@@ -1,0 +1,26 @@
+.hero {
+    background-color: #222;
+    color:white;
+    padding: 100px 0;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.card:hover {
+    /*moves it upward, creating a lifting effect*/
+    transform: translateY(-8px);
+    /* make it look like it is floating*/
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card {
+    /*animate all properties over 0.3 seconds"*/
+    transition: all 0.3s ease;
+}
